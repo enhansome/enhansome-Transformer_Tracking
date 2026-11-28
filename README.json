@@ -18,10 +18,10 @@
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
                 "last_commit": "2026-05-30T02:29:40Z",
-                "open_issues": 491,
+                "open_issues": 492,
                 "owner": "facebookresearch",
                 "repo": "sam2",
-                "stars": 20248,
+                "stars": 20252,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:28:14.224Z"
@@ -336,7 +336,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-12-13T11:02:33Z",
-                "open_issues": 114,
+                "open_issues": 116,
                 "owner": "gaomingqi",
                 "repo": "Track-Anything",
                 "stars": 7014,
@@ -494,7 +494,7 @@
                 "open_issues": 5,
                 "owner": "IdolLab",
                 "repo": "RAGTrack",
-                "stars": 234,
+                "stars": 233,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:28:14.224Z"
@@ -1032,7 +1032,7 @@
                 "id": 802742044,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-11-26T01:52:36Z",
+                "last_commit": "2026-11-28T11:21:05Z",
                 "open_issues": 0,
                 "owner": "983632847",
                 "repo": "Awesome-Multimodal-Object-Tracking",
@@ -1375,7 +1375,7 @@
                 "open_issues": 3,
                 "owner": "IdolLab",
                 "repo": "CADTrack",
-                "stars": 214,
+                "stars": 213,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:28:14.224Z"
@@ -1702,7 +1702,7 @@
                 "id": 802742044,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-11-26T01:52:36Z",
+                "last_commit": "2026-11-28T11:21:05Z",
                 "open_issues": 0,
                 "owner": "983632847",
                 "repo": "Awesome-Multimodal-Object-Tracking",
@@ -1830,7 +1830,7 @@
                 "open_issues": 5,
                 "owner": "vero1925",
                 "repo": "FocusTrack",
-                "stars": 47,
+                "stars": 48,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:28:14.224Z"
@@ -2191,7 +2191,7 @@
                 "id": 802742044,
                 "language": "Jupyter Notebook",
                 "license": "MIT",
-                "last_commit": "2026-11-26T01:52:36Z",
+                "last_commit": "2026-11-28T11:21:05Z",
                 "open_issues": 0,
                 "owner": "983632847",
                 "repo": "Awesome-Multimodal-Object-Tracking",
@@ -5628,7 +5628,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:56:23.843Z",
+    "last_updated": "2026-11-28T22:24:55.481Z",
     "original_repository_info": {
       "archived": false,
       "description": "This repository is a paper digest of Transformer-related approaches in visual tracking tasks.",
